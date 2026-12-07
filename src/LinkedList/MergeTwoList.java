@@ -29,6 +29,6 @@ public class MergeTwoList {
             temp = temp.next;            // 8) Move temp to the newly attached node
         }
         temp.next = (list1 != null) ? list1 : list2;       // 9) Attach the remaining nodes from either list
-        return res;            // 10) Return the head of the merged list
+        return res;
     }
 }
