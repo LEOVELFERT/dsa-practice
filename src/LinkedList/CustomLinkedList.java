@@ -150,16 +150,5 @@ public class CustomLinkedList {
             return node;
         }
 
-
-        public Node insertRecRev(int value, int index, Node node){
-            if(index==0) {
-                Node tempNode = new Node(value);
-                tempNode.next = node;
-                return tempNode;
-            }
-
-            node.next=insertRecRev(value,index,node);
-
-        }
     }
 }
