@@ -14,4 +14,9 @@ public class ListNode {
         this.val = val;
         this.next = next;
     }
+
+    public void addNext(ListNode node,int value) {
+        node.next = new ListNode(value);
+    }
+
   }
